@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daily-learning-wheel-pwa-v3';
+const CACHE_NAME = 'daily-learning-wheel-premium-v1';
 const ASSETS = [
   './',
   './index.html',

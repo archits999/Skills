@@ -1,7 +1,7 @@
 {
-  "name": "Daily Learning Spin Wheel",
+  "name": "Daily Learning Wheel Premium",
   "short_name": "Learning Wheel",
-  "description": "A 442-topic curiosity wheel for daily learning across history, mythology, science, space, gaming, football, mysteries, practical skills and more.",
+  "description": "A spin wheel with 442 curiosity topics and curated learning links.",
   "start_url": "./index.html",
   "scope": "./",
   "id": "./",
