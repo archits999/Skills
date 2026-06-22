@@ -1,18 +1,12 @@
-# Daily Learning Wheel Pro
+# Daily Learning Wheel Classic Plus
+
+This is the reverted simpler version of the Daily Learning Wheel.
+
+Changes:
+- Keeps the previous clean spin-wheel app experience
+- Removes Pro V3 extras like dashboards, achievements, skill trees and monthly recap
+- Keeps curated resources
+- Adds more topic buckets and learning topics
+- Progress still stays local to each user's own browser/device
 
 Upload all files in this folder to the root of your GitHub Pages repository.
-
-Features:
-- 1,000+ learning topics
-- Daily Topic Mode
-- Streaks
-- Favorites
-- Completed topics
-- Difficulty filters
-- Interest weighting
-- Mood buttons
-- Skill trees
-- Achievements
-- Monthly recap
-- Share/challenge buttons
-- Offline PWA support
